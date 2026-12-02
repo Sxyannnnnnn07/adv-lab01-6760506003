@@ -5,3 +5,6 @@
 - feature/*: พัฒนาความสามารถใหม่
 - bugfix/*: แก้ข้อผิดพลาด
 - รวมเข้า main หลังตรวจสอบแล้ว
+
+## Changelog
+- แก้ไขคำผิด `Welcom` เป็น `Welcome` ใน `index.html`
